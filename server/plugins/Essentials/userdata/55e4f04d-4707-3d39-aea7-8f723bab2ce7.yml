@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1770144135127
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1770144228872
+  login: 1770144125591
+money: '0'
+logoutlocation:
+  world: 7ff34757-40f1-468d-8f73-4393f732f06d
+  world-name: bwlobby
+  x: -1457.1575457918782
+  y: 65.0
+  z: -116.22034995443558
+  yaw: -21.63432502746582
+  pitch: 10.759110450744629
+last-account-name: CinarDeb
+lastlocation:
+  world: d2db6118-44f8-43b3-af08-4ac4d68699bb
+  world-name: world
+  x: 296.1742560989459
+  y: 84.0
+  z: 130.38254852145334
+  yaw: -57.825016021728516
+  pitch: 7.565095901489258

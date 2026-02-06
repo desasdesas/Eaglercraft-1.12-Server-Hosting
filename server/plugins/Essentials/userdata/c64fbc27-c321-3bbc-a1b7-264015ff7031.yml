@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769538463976
+  login: 1769537998317
+money: '0'
+last-account-name: 6_E
+logoutlocation:
+  world: 7ff34757-40f1-468d-8f73-4393f732f06d
+  world-name: bwlobby
+  x: -1457.1575457918782
+  y: 65.0
+  z: -116.22034995443558
+  yaw: 269.94976806640625
+  pitch: 10.759110450744629

@@ -1,0 +1,18 @@
+bedwars:
+  location: world, 298.500, 87.000, 128.500
+  lines:
+  - '&c&lBED&f&lWARS'
+  - '&f'
+  - '&e&lOYNAMAK ICIN TIKLA'
+  - '&4&l[DENEME SÜRÜMÜ]'
+surv:
+  location: world, 298.500, 86.901, 131.500
+  lines:
+  - '&b&lHAYATTA KALMA'
+  - '&f'
+  - '&e&lOYNAMAK ICIN TIKLA'
+  - '&u&l[ANA OYUN]'
+bas:
+  location: world, 290.500, 88.406, 138.500
+  lines:
+  - '&u&lÖLDÜRME SIRALAMASI'

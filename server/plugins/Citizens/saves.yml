@@ -1,0 +1,32 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 0
+npc:
+  '0':
+    metadata:
+      player-skin-textures: ewogICJ0aW1lc3RhbXAiIDogMTc2OTk3MjE5NzAzMCwKICAicHJvZmlsZUlkIiA6ICI5YjBkNDI0OGI5NmQ0YTg0OWZlYjg0NzA4N2QxNmIxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCZWRXYXJzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE4MDYzYTFhNDk3MGMxYjI2N2RlN2QxYTZlNmRkMGY5NjVkNWEyZjRlMGIxMTQxNjhlZGI4ZThlMjg4N2MxMmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMzQwYzBlMDNkZDI0YTExYjE1YThiMzNjMmE3ZTllMzJhYmIyMDUxYjI0ODFkMGJhN2RlZmQ2MzVjYTdhOTMzIgogICAgfQogIH0KfQ==
+      cached-skin-uuid-name: bedwars
+      cached-skin-uuid: 9b0d4248-b96d-4a84-9feb-847087d16b1b
+      player-skin-signature: uInhgUYVXvYHkUW32Cca+6o/BSzZQDxZvajW3f5Ee9sEmDL+76oP2kp4BQMspVgRXGJZAcXpIu24M4j2LGQ//zWYR6Bu3CJNPSjRZSD7cN4/crVhHfopv6oATPnqtHEhR1E3lg6JSfpuAVUOD3rSb5tFCfG2qpli55V3PqjxDRktU27V3B4vmPEPf462CaHXYXdPqSNMXQfqhohQaj1b6RAP01/UUOpxiGEHpE4oA3qZuD9Id1ABDre7V9/fUZo+TBAmfCSufdU7JMamvpdSr+k6R5DysPxbt5+5I+UftD2qYPVjR2qPMvnOIvL8suUCqoPfZoze0EakYU4bCOMkvRy9HkipRDfSVfWt0x6BkSC2aUw716WnbTng8hoxu11beTLsvFxC4YLH19NOJB1yWWNfx0tHG1MgrzUEjHbivQ/ulOjopc10fz7tMfSntqXLyqfsoVjIkicsI3k6VzSJEloZCCbrbX4lW1puExUhpOQrhfO9ifv0a8em5czLaqfuuBJZkKdQBsQqpeAmYr87HKqVBeRYf7WQV8+aGmpZGvywRUI7WVp7ougHLCK6EyR62Ga+gr4CnbapHDt+4XQAhO0fhdplhHcjsStfl47iDvgfY7WkJyFOQ0i7bqWeXC0nqJgji3895N8R0BcDrF2WCwqUbBKVPh+6YqFiG0peI6Y=
+    name: §f
+    uuid: 2f238ec1-81be-4157-895e-10f746f073f3
+    traits:
+      type: PLAYER
+      location:
+        world: world
+        x: '298.5114'
+        y: '84.0'
+        z: '128.6431'
+        yaw: '91.5640640258789'
+        pitch: '0.0'
+      spawned: true
+      owner:
+        owner: CinarDeb
+        uuid: 55e4f04d-4707-3d39-aea7-8f723bab2ce7
+      gravity:
+        enabled: false
+    traitnames: mounttrait,type,location,spawned,owner,inventory,gravity,equipment
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
